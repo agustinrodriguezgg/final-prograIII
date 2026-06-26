@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Géneros — tomo.</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="../js/session.js"></script>
+    <script type="module" src="../js/generos.js"></script>
+</head>
+<body>
+    <nav class="barra-navegacion">
+        <span class="logo-nav">tomo.</span>
+        <div class="enlaces-nav" id="enlaces-nav">
+            <a href="./libros.html" class="link-nav">Libros</a>
+            <a href="./generos.html" class="link-nav activo">Géneros</a>
+            <a href="./autores.html" class="link-nav">Autores</a>
+            <a href="./anotaciones.html" class="link-nav">Anotaciones</a>
+        </div>
+        <a href="#" class="btn-salir" id="btn-salir">Cerrar sesión</a>
+    </nav>
+
+    <div class="contenedor-gestor">
+        <aside class="panel-controles">
+            <div class="tarjeta-control">
+                <h3>Géneros</h3>
+                <p class="descripcion-control">Organizá tus libros por géneros con colores personalizados.</p>
+                <button id="btn-agregar-genero" class="boton-bloque">+ Agregar género</button>
+            </div>
+        </aside>
+        <section class="panel-catalogo">
+            <h2>Géneros literarios</h2>
+            <ul id="lista-generos" class="lista-generos"></ul>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-contenido">
+            <p><strong>Programación Web - UTN FRT</strong> | Trabajo Práctico Final</p>
+            <ul class="lista-integrantes">
+                <li>Agustin Rodriguez <a href="https://github.com/agustinrodriguezgg" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a></li>
+                <li>Axel Molina <a href="https://github.com/axel674" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a></li>
+                <li>Lara Serrano <a href="https://github.com/Laraain" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a></li>
+                <li>Agustin Maidana <a href="https://github.com/AgusTinMd" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a></li>
+                <li>Giacomo Marangon <a href="https://github.com/Giacomo3945" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a></li>
+                <li>Esteban Nájera <a href="https://github.com/najeraesteban" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
